@@ -1,0 +1,19 @@
+[props/source%3A%3A...ta-1password-cli-tool%2A.log%2A]
+owner = admin
+version = 9.2.2
+modtime = 1759165973.037724000
+
+[props/source%3A%3A...ta_1password_cli_tool%2A.log%2A]
+owner = admin
+version = 9.2.2
+modtime = 1759165973.525005000
+
+[props/onepassword%3Agroups]
+owner = admin
+version = 9.2.2
+modtime = 1759170870.837002000
+
+[props/onepassword%3Ausers]
+owner = admin
+version = 9.2.2
+modtime = 1759170884.795013000
